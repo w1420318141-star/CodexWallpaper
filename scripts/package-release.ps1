@@ -11,7 +11,7 @@ New-Item -ItemType Directory -Path $Dist -Force | Out-Null
 if(Test-Path -LiteralPath $Stage){Remove-Item -LiteralPath $Stage -Recurse -Force}
 if(Test-Path -LiteralPath $Zip){Remove-Item -LiteralPath $Zip -Force}
 New-Item -ItemType Directory -Path $Stage -Force | Out-Null
-foreach($file in @('README.md','LICENSE','CHANGELOG.md','SECURITY.md','CONTRIBUTING.md','THIRD_PARTY_NOTICES.md','install.cmd','uninstall.cmd')){Copy-Item -LiteralPath (Join-Path $Root $file) -Destination $Stage -Force}
+foreach($file in @('README.md','LICENSE','CHANGELOG.md','SECURITY.md','CONTRIBUTING.md','THIRD_PARTY_NOTICES.md','PUBLISHING.md','update.json','install.cmd','uninstall.cmd')){Copy-Item -LiteralPath (Join-Path $Root $file) -Destination $Stage -Force}
 Copy-Item -LiteralPath (Join-Path $Root 'docs') -Destination $Stage -Recurse -Force
 function Copy-Clean([string]$Source,[string]$Destination,[string[]]$ExtraExclude=@()){
   New-Item -ItemType Directory -Path $Destination -Force | Out-Null
