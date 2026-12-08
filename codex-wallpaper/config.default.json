@@ -1,0 +1,21 @@
+{
+  "configVersion": 1,
+  "enabled": true,
+  "wallpaperId": null,
+  "followWallpaperEngineSelection": true,
+  "theme": "light",
+  "fontColor": "#050505",
+  "artImagePath": null,
+  "autoCheckUpdates": false,
+  "updateManifestUrl": "",
+  "panelOpacity": 0.22,
+  "sidebarOpacity": 0.34,
+  "composerOpacity": 0.46,
+  "blurPx": 0,
+  "wallpaperClarity": 100,
+  "rotationEnabled": false,
+  "rotationIntervalSec": 300,
+  "rotationOrder": "sequence",
+  "videoMaxBytes": 268435456,
+  "port": 9333
+}

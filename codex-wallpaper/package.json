@@ -1,0 +1,14 @@
+{
+  "name": "codex-wallpaper",
+  "version": "0.8.0",
+  "private": true,
+  "description": "Reversible CDP wallpaper injector for the Codex desktop renderer.",
+  "type": "commonjs",
+  "scripts": {
+    "inject": "node injector.cjs",
+    "test": "node tests/wallpaper.test.cjs && node tests/ui.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

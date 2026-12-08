@@ -1,0 +1,22 @@
+{
+  "name": "we-wallpaper",
+  "version": "0.6.1",
+  "description": "Wallpaper Engine 壁纸库 for Codex: true native Codex background, panel, player, terminal/desktop backgrounds, rotation.",
+  "type": "commonjs",
+  "private": true,
+  "license": "MIT",
+  "bin": {
+    "we-wallpaper": "./mcp/server.cjs"
+  },
+  "scripts": {
+    "scan": "node ./lib/scan.cjs",
+    "selftest": "node ./mcp/server.cjs --selftest",
+    "serve": "node ./scripts/serve.cjs --panel",
+    "test": "node tests/scan.test.cjs && node tests/preview.test.cjs && node tests/mcp.test.cjs && node tests/shell.test.cjs && node tests/serve.test.cjs && node tests/codex-background.test.cjs",
+    "test:ui": "node tests/ui-bridge-smoke.cjs",
+    "install-plugin": "node install.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

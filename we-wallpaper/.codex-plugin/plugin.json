@@ -1,0 +1,49 @@
+{
+  "name": "we-wallpaper",
+  "version": "0.6.1",
+  "description": "Wallpaper Engine 壁纸库 for Codex：原生动态背景、软件内选图、播放窗口、终端与桌面壁纸。",
+  "author": {
+    "name": "local"
+  },
+  "homepage": "",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "wallpaper-engine",
+    "wallpaper",
+    "codex",
+    "mcp",
+    "steam",
+    "workshop",
+    "appearance",
+    "desktop",
+    "theme",
+    "playlist",
+    "terminal"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Wallpaper Engine",
+    "shortDescription": "在 Codex 内选择壁纸并一键设为软件动态背景",
+    "longDescription": "读取本机 Wallpaper Engine（Steam app 431960）的壁纸库：Workshop 订阅与本地工程都算，解析 project.json 得到标题、类型、预览图、视频与网页入口。\n\nCodex 左侧栏和对话侧面板都可以打开 Wallpaper Engine 控制面板。选好壁纸后点击“设为 Codex 背景”，插件会让 Wallpaper Engine 用独立无边框窗口原生播放该壁纸，把它放在半透明 Codex 窗口后方；不会修改 Windows 桌面壁纸。关闭背景时恢复 Codex 原窗口样式并隐藏壁纸窗口。\n\nvideo、web 与 scene（含 scene.pkg）都由 Wallpaper Engine 原生渲染。也保留独立播放窗口、Windows Terminal 背景和 Windows 桌面壁纸能力。",
+    "developerName": "local",
+    "category": "Appearance",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "",
+    "privacyPolicyURL": "",
+    "termsOfServiceURL": "",
+    "defaultPrompt": [
+      "看看我本地有哪些 Wallpaper Engine 壁纸",
+      "打开 Wallpaper Engine 控制面板",
+      "把当前壁纸设为 Codex 动态背景",
+      "在 Codex 面板里选择 Wallpaper Engine 壁纸",
+      "把当前壁纸设成终端背景",
+      "每 5 分钟自动换一张视频壁纸"
+    ],
+    "brandColor": "#0EA5E9",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

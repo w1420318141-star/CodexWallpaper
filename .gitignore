@@ -1,0 +1,29 @@
+# Generated/runtime data
+**/.runtime/
+**/backups/
+**/*.log
+**/injector-heartbeat.txt
+
+# User-specific configuration and artwork
+codex-wallpaper/config.json
+config.json
+**/assets/custom-art.*
+**/config.json
+!**/config.default.json
+
+# Build outputs
+*.exe
+*.lnk
+dist/
+*.zip
+
+# Dependencies and local environments
+node_modules/
+.venv/
+.venv-*/
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

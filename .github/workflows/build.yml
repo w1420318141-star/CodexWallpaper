@@ -1,0 +1,37 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test
+        working-directory: codex-wallpaper
+        run: npm test
+      - name: Build release archive
+        shell: powershell
+        run: .\scripts\package-release.ps1
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CodexWallpaper-release
+          path: |
+            dist/*.zip
+            dist/*.sha256
+      - name: Publish tagged release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.zip
+            dist/*.sha256
